@@ -1,0 +1,17 @@
+{
+  "name": "pitwall-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "F1 race strategy, telemetry and race engineer workbench",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.8.0",
+    "typescript": "^5.5.0"
+  }
+}
